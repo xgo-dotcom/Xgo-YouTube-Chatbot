@@ -1,7 +1,7 @@
 # Xgo YouTube Chatbot
 
-**Price: US$19 one-off — By Joel Garland — Xgo AI**
-**Copyright © 2026 Joel Xgo / Xgo — All Rights Reserved. See LICENSE.**
+**Premium subscription: A$20/month via Stripe or PayPal (checkout being set up) — By Joel Garland — Xgo AI**
+**Open source under the MIT licence — see LICENSE.**
 
 A simple YouTube chat bot starter. Demo only — no real YouTube
 account is needed to try it.
@@ -68,7 +68,7 @@ moderator in charge.
 
 ## Open source
 
-This bot is copyright © 2026 Joel Xgo / Xgo, All Rights Reserved (see `LICENSE`,
+This bot is open source under the MIT licence (see `LICENSE`,
 Copyright (c) 2026 Joel Garland). You may use, copy, modify,
 and share it under those terms. See `OPEN_NETWORK.md` in the
 pack folder for how to run these bots as an open network.
@@ -85,7 +85,7 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 
 
 - **What you need:** your own Gemini API key from Google AI Studio, set as `GEMINI_API_KEY` (or in `config.json` under `gemini`: model `gemini-3.8-flash`, endpoint `https://generativelanguage.googleapis.com/v1beta`). No key is included.
-- **Honest limits:** this product does not beat Gemini on raw capability, model size or scale — Gemini is Google's large model; this is a small, simple starter template. The demo still runs offline with canned replies until you wire the API in yourself, and Gemini use is billed by Google under your own account. What it honestly offers instead: an offline demo, a one-off price with no subscription, and a kit made to help people.
+- **Honest limits:** this product does not beat Gemini on raw capability, model size or scale — Gemini is Google's large model; this is a small, simple starter template. The demo still runs offline with canned replies until you wire the API in yourself, and Gemini use is billed by Google under your own account. What it honestly offers instead: an offline demo, a subscription-only model (no one-off purchase), and a kit made to help people.
 
 ## Honest limits
 
@@ -127,7 +127,7 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 - Realistic presentation: no DEMO badges or banners in the visible app; sample data uses plausible names and numbers.
 - Every button, page and demo re-tested; small bugs fixed.
 - Honest limits stay in this README (and API.md where there is one): what needs the buyer's own account or API key to go live, and what runs locally on sample data.
-- Price unchanged: US$19 one-off.
+- Price: A$20/month subscription (Stripe or PayPal, checkout being set up).
 
 ## What's new in v1.3.2 (Dec 2026)
 
@@ -137,7 +137,7 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 
 - Gemini API readiness: the correct Google Gemini API is documented (`GEMINI.md`), with an empty `gemini` block in `config.example.json` — model `gemini-3.8-flash`, endpoint `https://generativelanguage.googleapis.com/v1beta`. Bring your own key from Google AI Studio; no key is included.
 - Honest limits updated: this product does not claim to beat Gemini on raw capability, model size or scale.
-- Price unchanged: US$19 one-off.
+- Price: A$20/month subscription (Stripe or PayPal, checkout being set up).
 
 ## Future-proofing (v1.3.2 — Dec 2026)
 
@@ -166,3 +166,19 @@ written down in `PERSONALITY.md` so a buyer can read it and edit the
 replies in plain text. Demo only — it does not read a real live chat
 until the buyer connects it with their own account and key, following
 that platform's rules.
+
+
+## 🎬 Promo video
+
+[Watch the 5-second Xgo promo for this package](promo.mp4)
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only. Software package + app included; cancel any time with Stripe or PayPal once live.
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+
+
+## Package picture
+
+Xgo YouTube Chatbot uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `the package picture pack`. Image: AI-generated realistic picture — not a photograph. Honest limits: Demo only — no real YouTube account is needed to try it.
